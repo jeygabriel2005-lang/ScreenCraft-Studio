@@ -66,7 +66,7 @@ export default function Dashboard() {
         <section className="erp-card" aria-labelledby="h-pagos">
           <div className="erp-card-cab">
             <h2 id="h-pagos">Movimientos recientes</h2>
-<Link to="../finanzas" className="erp-enlace">           
+              <Link to="/erp/finanzas" className="erp-enlace">        
             </Link>
           </div>
           <ul className="erp-lista">
