@@ -94,6 +94,12 @@ function Portada() {
         onNavigate={setActiveScreen}
         onOpenInquiry={() => openInquiry()}
       />
+      <a
+        href="#/erp"
+        className="fixed bottom-6 right-6 z-40 rounded-md bg-[#0D0D0D] px-5 py-3 text-sm font-semibold text-white shadow-lg ring-1 ring-[#8a6a1f] transition hover:bg-[#2a2a2a] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8a6a1f]"
+      >
+        Acceso ERP →
+      </a>
 
       <ArticleReaderModal
         article={selectedArticle}
