@@ -8,11 +8,11 @@ import Reportes from "./Reportes";
 import "./erp.css";
 
 const enlaces = [
-  { to: "dashboard", etiqueta: "Dashboard", icono: "▦" },
-  { to: "inventario", etiqueta: "Inventario", icono: "⌂" },
-  { to: "clientes", etiqueta: "Clientes", icono: "☺" },
-  { to: "finanzas", etiqueta: "Finanzas", icono: "$" },
-  { to: "reportes", etiqueta: "Reportes", icono: "☰" },
+  { to: "/erp/dashboard", etiqueta: "Dashboard", icono: "▦" },
+  { to: "/erp/inventario", etiqueta: "Inventario", icono: "⌂" },
+  { to: "/erp/clientes", etiqueta: "Clientes", icono: "☺" },
+  { to: "/erp/finanzas", etiqueta: "Finanzas", icono: "$" },
+  { to: "/erp/reportes", etiqueta: "Reportes", icono: "☰" },
 ];
 
 function Contenido() {
@@ -60,13 +60,13 @@ function Contenido() {
 
         <main id="erp-main" className="erp-main" tabIndex={-1}>
           <Routes>
-            <Route index element={<Navigate to="dashboard" replace />} />
+            <Route index element={<Navigate to="/erp/dashboard" replace />} />
             <Route path="dashboard" element={<Dashboard />} />
             <Route path="inventario" element={<Inventario />} />
             <Route path="clientes" element={<Clientes />} />
             <Route path="finanzas" element={<Finanzas />} />
             <Route path="reportes" element={<Reportes />} />
-            <Route path="*" element={<Navigate to="dashboard" replace />} />
+            <Route path="*" element={<Navigate to="/erp/dashboard" replace />} />
           </Routes>
         </main>
       </div>
