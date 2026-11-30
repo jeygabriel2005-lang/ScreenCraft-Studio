@@ -28,6 +28,7 @@ function Contenido() {
           <span className="erp-marca-titulo">Tuxpan Alta Gama</span>
           <span className="erp-marca-sub">Panel ERP</span>
         </div>
+
         <nav>
           {enlaces.map((e) => (
             <NavLink
@@ -42,8 +43,16 @@ function Contenido() {
             </NavLink>
           ))}
         </nav>
-        </nav>
+
+        <Link to="/crm" className="erp-nav erp-nav-crm">
+          <span aria-hidden="true" className="erp-nav-icono">
+            ◈
+          </span>
+          Ir al CRM
+        </Link>
+
         <Link to="/" className="erp-volver">
+          ← Volver al sitio
         </Link>
       </aside>
 
