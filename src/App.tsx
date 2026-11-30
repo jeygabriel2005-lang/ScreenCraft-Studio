@@ -10,6 +10,7 @@ import { PropertyDetailModal } from './components/PropertyDetailModal';
 import { RealEstateScreen } from './components/RealEstateScreen';
 import { TourismScreen } from './components/TourismScreen';
 import ErpLayout from './components/erp/ErpLayout';
+import CrmLayout from './components/crm/CrmLayout';
 import type {
   CurrencyCode,
   EditorialArticle,
