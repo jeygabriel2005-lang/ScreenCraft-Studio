@@ -42,12 +42,7 @@ function Contenido() {
             </NavLink>
           ))}
         </nav>
-        <Link to="/crm" className="erp-nav erp-nav-crm">
-          <span aria-hidden="true" className="erp-nav-icono">
-            ◈
-          </span>
-          Ir al CRM
-        </Link>
+        </nav>
         <Link to="/" className="erp-volver">
         </Link>
       </aside>
