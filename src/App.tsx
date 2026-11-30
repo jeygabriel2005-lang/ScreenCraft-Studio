@@ -131,6 +131,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Portada />} />
         <Route path="/erp/*" element={<ErpLayout />} />
+        <Route path="/crm/*" element={<CrmLayout />} />
       </Routes>
     </HashRouter>
   );
