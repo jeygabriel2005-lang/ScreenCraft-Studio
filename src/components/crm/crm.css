@@ -1,0 +1,321 @@
+/* CRM — se apoya en erp.css (mismas variables, tarjetas, tablas y botones) */
+
+/* ---------- Selector de periodo ---------- */
+.crm-rango {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.crm-rango .erp-chips {
+  margin-bottom: 0;
+}
+
+/* ---------- Indicadores ---------- */
+.erp-kpis.seis {
+  grid-template-columns: repeat(3, 1fr);
+}
+.crm-delta.pos {
+  color: var(--verde);
+}
+.crm-delta.neg {
+  color: var(--rojo);
+}
+
+/* ---------- Gráfica de barras ---------- */
+.crm-grafica-scroll {
+  overflow-x: auto;
+}
+.crm-grafica {
+  position: relative;
+  min-width: 640px;
+}
+.crm-grafica svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.crm-txt {
+  font-size: 12.5px;
+  fill: var(--ink-2);
+  font-family: inherit;
+}
+.crm-rejilla {
+  stroke: var(--linea);
+  stroke-width: 1;
+}
+.crm-eje {
+  stroke: #b9b2a3;
+  stroke-width: 1.5;
+}
+.crm-barra {
+  fill: var(--oro);
+  transition: fill 0.12s ease;
+}
+.crm-barra.activa {
+  fill: #5c4510;
+}
+.crm-franja {
+  fill: var(--oro-claro);
+  opacity: 0.7;
+}
+.crm-guia {
+  stroke: var(--oro);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+/* ---------- Tooltip (gráfica y mapa) ---------- */
+.crm-tooltip {
+  position: absolute;
+  z-index: 5;
+  min-width: 200px;
+  max-width: 280px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  pointer-events: none;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.crm-tt-mapa {
+  transform: translate(-50%, calc(-100% - 38px));
+}
+.crm-tt-fila {
+  color: #d9d4c7;
+}
+.crm-tt-monto {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  color: #e6c981;
+}
+.crm-tooltip ul {
+  margin: 6px 0 0;
+  padding: 6px 0 0 16px;
+  border-top: 1px solid #333;
+  color: #d9d4c7;
+}
+
+.crm-tabla-scroll {
+  max-height: 340px;
+  overflow: auto;
+}
+.crm-chica {
+  min-width: 0 !important;
+}
+
+/* ---------- Mapa ---------- */
+.crm-mapa-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.crm-mapa {
+  position: relative;
+}
+.crm-mapa svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--linea);
+}
+.mapa-mar {
+  fill: #dbe7ea;
+}
+.mapa-tierra {
+  fill: #f1ebdd;
+  stroke: #d8cfba;
+  stroke-width: 1.5;
+}
+.mapa-isla {
+  stroke: #d8cfba;
+}
+.mapa-rio {
+  stroke: #dbe7ea;
+}
+.mapa-etiqueta {
+  font-size: 13px;
+  font-style: italic;
+  font-family: "Playfair Display", Georgia, serif;
+}
+.mapa-mar-txt {
+  fill: #5f7f86;
+}
+.mapa-nota {
+  font-size: 11px;
+  fill: #8a8372;
+}
+.mapa-norte path {
+  fill: var(--ink);
+}
+.mapa-norte text {
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--ink);
+}
+.mapa-zona {
+  cursor: pointer;
+  outline: none;
+}
+.mapa-burbuja {
+  fill: var(--oro);
+  fill-opacity: 0.82;
+  stroke: #fff;
+  stroke-width: 2.5;
+  transition: fill 0.12s ease, fill-opacity 0.12s ease;
+}
+.mapa-zona.activa .mapa-burbuja,
+.mapa-zona:focus-visible .mapa-burbuja {
+  fill: #5c4510;
+  fill-opacity: 1;
+}
+.mapa-zona:focus-visible .mapa-burbuja {
+  stroke: var(--ink);
+}
+.mapa-zona.vacia .mapa-burbuja {
+  fill: #b9b2a3;
+}
+.mapa-num {
+  font-size: 15px;
+  font-weight: 700;
+  fill: #fff;
+  pointer-events: none;
+}
+.mapa-zona-nombre {
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: #f1ebdd;
+  stroke-width: 3px;
+  pointer-events: none;
+}
+
+.crm-subtitulo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+}
+.crm-ranking {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.crm-ranking li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+.crm-ranking li.activa {
+  background: var(--oro-claro);
+  border-color: var(--oro);
+}
+.crm-ranking-cab {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* ---------- Pipeline ---------- */
+.crm-kanban {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(220px, 1fr));
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  align-items: start;
+}
+.crm-col {
+  background: #efe9dc;
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  padding: 14px;
+}
+.crm-col-cab {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+.crm-col-cab h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+.crm-col-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.crm-tarjeta {
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.crm-tarjeta-valor {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--oro);
+}
+.crm-mover {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.crm-mover .erp-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.crm-col-vacia {
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 16px 4px;
+  margin: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .erp-kpis.seis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .crm-mapa-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .erp-kpis.seis {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crm-barra,
+  .mapa-burbuja {
+    transition: none;
+  }
+}
+
+/* Evita que tablas anchas desborden las columnas en pantallas pequeñas */
+.erp-dos-col > *,
+.crm-mapa-grid > * {
+  min-width: 0;
+}
